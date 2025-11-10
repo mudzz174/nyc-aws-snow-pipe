@@ -1,0 +1,40 @@
+
+version: 2
+
+models:
+  - name: trip_cleaned
+    description: "This is staging model to clean NYC yellow taxi trip data"
+    config:
+      materialized: incremental
+      unique_key: row_hash
+    columns:
+      - name: vendor_id
+        description: "The unique key for taxi vendor"
+        tests:
+          - not_null
+      - name: pickup_ts
+        description: "This is taxi pickup timestamp"
+        tests:
+          - not_null
+      - name: dropoff_ts
+        description: "This is taxi dropoff timestamp"
+      - name: passenger_count
+        description: "This is number of passengers in the taxi"
+      - name: trip_distance
+        description: "This is the distance of the trip"
+        tests:
+          - not_null
+      - name: fare_amount
+        description: "This is fare amount for the trip"
+        tests:
+          - not_null
+      - name: tip_amount
+        description: "This is tip amount for the trip"
+      - name: total_amount
+        description: "This is total trip amount"
+        tests:
+          - not_null
+      - name: ingested_at
+        description: "This is the timestamp when the record was ingested into the system"
+        tests:
+          - not_null

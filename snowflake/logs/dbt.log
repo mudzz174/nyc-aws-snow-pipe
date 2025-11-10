@@ -1,0 +1,31 @@
+[0m18:30:01.660141 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10585b520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107689b70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107689690>]}
+
+
+============================== 18:30:01.662881 | ea2467b4-67de-4db5-8df6-e30313f926c3 ==============================
+[0m18:30:01.662881 [info ] [MainThread]: Running with dbt=1.7.19
+[0m18:30:01.663219 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/mudit/.dbt', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt init nyc_dbt_pipeline', 'send_anonymous_usage_stats': 'True'}
+[0m18:30:01.663576 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse dict {'dir': PosixPath('/Users/mudit/.dbt')}
+[0m18:30:01.663767 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m18:30:01.664353 [debug] [MainThread]: Starter project path: /Users/mudit/anaconda3/lib/python3.10/site-packages/dbt/include/starter_project
+[0m18:30:01.667243 [info ] [MainThread]: 
+Your new dbt project "nyc_dbt_pipeline" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:30:01.667506 [info ] [MainThread]: Setting up your profile.
+[0m18:40:17.090212 [info ] [MainThread]: Profile nyc_dbt_pipeline written to /Users/mudit/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:40:17.114042 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 615.50476, "process_user_time": 3.041023, "process_kernel_time": 0.282097, "process_mem_max_rss": "168984576", "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m18:40:17.116795 [debug] [MainThread]: Command `dbt init` succeeded at 18:40:17.116473 after 615.51 seconds
+[0m18:40:17.117829 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10585b520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107632fe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10768bb50>]}
+[0m18:40:17.118653 [debug] [MainThread]: Flushing usage events

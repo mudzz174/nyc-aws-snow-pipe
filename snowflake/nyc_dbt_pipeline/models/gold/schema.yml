@@ -1,0 +1,33 @@
+
+version: 2
+
+models:
+  - name: daily_agg
+    description: "This is staging model to clean NYC yellow taxi trip data"
+    config:
+      materialized: table
+    columns:
+      - name: pickup_day
+        description: "This is the day of pickup"
+        tests:
+          - not_null
+      - name: trips
+        description: "This is total number of trips"
+        tests:
+          - not_null
+      - name: avg_trip_distance
+        description: "This is average trip distance"
+        tests:
+          - not_null
+      - name: avg_fare
+        description: "This is average fare amount for the day"
+        tests:
+          - not_null
+      - name: avg_tip_pct
+        description: "This is average tip percentage for the day"
+        tests:
+          - not_null
+      - name: total_revenue
+        description: "This is total revenue for the day"
+        tests:
+          - not_null
