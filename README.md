@@ -15,7 +15,9 @@ S3 (Raw Data) ──► Snowflake External Stage ──► dbt (Bronze → Silve
             └────────────► AWS IAM + Storage Integration ──► Secure Data Access
 
 ## 2. Streaming
+
 Note: This project also shows streaming data processing using kensis and glue on conceptual basis as these services are not part of AWS's free tier account.
+
 Local Producer (Python)  ───►  Amazon Kinesis Firehose  ───►  S3 (Bronze/raw JSON)
                                                                         │
                                                                         ▼
@@ -66,7 +68,7 @@ nyc-aws-snow-pipe/
 │   │   │   ├── silver/
 │   │   │   │   └── silver_clean_taxi.sql
 │   │   │   └── gold/
-│   │   │      └── gold_daily_summary.sql
+│   │   │       └── gold_daily_summary.sql
 │   │   └── dbt_project.yml
 │   ├── sql/
 │   │   ├── etl_setup.sql
